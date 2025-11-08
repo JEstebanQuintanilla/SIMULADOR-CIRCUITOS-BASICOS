@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Diseñador de Circuitos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Diseñador de Circuitos Eléctricos</h1>
+  </header>
+
+  <main>
+    <div id="panel">
+      <h2>Componentes</h2>
+      <button class="btn-componente" data-type="bateria"> Batería</button>
+      <button class="btn-componente" data-type="resistencia"> Resistencia</button>
+      <hr>
+      <button id="btn-borrar-todo" style="background-color:#d9534f;">Borrar Todo</button>
+      <button id="btn-calcular">Calcular</button>
+    </div>
+    <div id="workspace" style="position:relative; overflow:hidden;">
+      <svg id="wires" width="100%" height="100%" 
+           style="position:absolute; top:0; left:0; z-index:0">
+      </svg>
+    </div>
+    <div id="menu-eliminar">Eliminar</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
